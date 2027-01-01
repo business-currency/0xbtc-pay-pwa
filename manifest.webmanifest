@@ -1,0 +1,26 @@
+{
+  "id": "/0xbtc-pay-pwa/",
+  "name": "0xBTC Pay",
+  "short_name": "0xBTC Pay",
+  "description": "0xBTC Pay wallet",
+  "start_url": "/0xbtc-pay-pwa/",
+  "scope": "/0xbtc-pay-pwa/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0c0e",
+  "theme_color": "#0c0c0e",
+  "icons": [
+    {
+      "src": "/0xbtc-pay-pwa/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/0xbtc-pay-pwa/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
